@@ -101,7 +101,7 @@ Developed responsive UI components in HTML, CSS, and JavaScript for the **EDITKA
 
 | Domain | Stack |
 |--------|-------|
-| Languages | Python · Java · C · PHP |
+| Languages | Python · Java · C  |
 | ML & AI | TensorFlow/Keras · Scikit-learn · OpenCV · NumPy · Pandas |
 | NLP & LLMs | Groq API (Llama 3.3 70B) · Prompt Engineering · LLM Pipelines |
 | Backend | Flask · REST APIs |
