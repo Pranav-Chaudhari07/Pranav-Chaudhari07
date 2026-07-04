@@ -106,9 +106,9 @@ Developed responsive UI components in HTML, CSS, and JavaScript for the **EDITKA
 | NLP & LLMs | Groq API (Llama 3.3 70B) · Prompt Engineering · LLM Pipelines |
 | Backend | Flask · REST APIs |
 | Frontend | HTML5 · CSS3 · JavaScript · Streamlit |
-| Databases | MySQL · MongoDB · SQLite · DuckDB |
-| Tools | Git · GitHub · Docker · Postman · VS Code |
-| Concepts | Deep Learning · Transfer Learning · NLP · OOP · Data Structures |
+| Databases | MySQL · MongoDB · SQLite  |
+| Tools | Git · GitHub · Docker · Postman · VS Code · Jupyter Notebbok · PowerBI · Excel   |
+| Concepts | Deep Learning · Transfer Learning · NLP · OOP · Data Structures  · Machine Learning  · Operating System  · Data Science |
 
 ---
 
@@ -116,7 +116,6 @@ Developed responsive UI components in HTML, CSS, and JavaScript for the **EDITKA
 
 - Extending the document fraud detection system with broader document type support
 - Exploring MLOps fundamentals — model versioning, monitoring, and CI/CD for ML pipelines
-- Preparing for **Amazon ML Summer School 2026** — revisiting probability, optimisation, and deep learning fundamentals
 - Contributing to **Data Polaris**, the AI & Data Science club at RCPIT
 - Looking for **ML / Data Science / Data Analyst internship** roles (remote preferred)
 
