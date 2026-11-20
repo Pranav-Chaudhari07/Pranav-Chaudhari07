@@ -12,7 +12,7 @@
 
 ---
 
-Second-year B.Tech CSE (Data Science) student at R.C. Patel Institute of Technology, Shirpur. My focus is applied ML and AI systems — building pipelines that work under real-world constraints, not just on clean benchmarks. I want to understand where models fail, how to connect LLMs to actual data, and what it takes to ship inference APIs that hold up in production.
+B.Tech CSE (Data Science) student at R.C. Patel Institute of Technology, Shirpur. My focus is applied ML and AI systems — building pipelines that work under real-world constraints, not just on clean benchmarks. I want to understand where models fail, how to connect LLMs to actual data, and what it takes to ship inference APIs that hold up in production.
 
 Interned at **Vault of Code** twice — first as a Software Development Intern building production web interfaces, then as an AI & Prompt Engineering Intern designing LLM pipelines that reduced generation latency by 15%.
 
