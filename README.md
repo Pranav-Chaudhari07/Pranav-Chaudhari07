@@ -118,12 +118,12 @@ Churn prediction with **explainable risk scores** — single + batch CSV predict
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
 </p>
 <p align="center">
-  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/RAG_%2B_MCP-7C3AED?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Groq_Llama_3.3_70B-F55036?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/SHAP-Explainability-0EA5E9?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
+  <img src="https://img.shields.io/badge/RAG_%2B_MCP-7C3AED?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/Groq_Llama_3.3_70B-F55036?style=for-the-badge&logo=meta&logoColor=white" />
+  <img src="https://img.shields.io/badge/SHAP_Explainability-0EA5E9?style=for-the-badge&logo=shap&logoColor=white" />
   <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-  <img src="https://img.shields.io/badge/LLM_Evaluation-111827?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/LLM_Evaluation-111827?style=for-the-badge&logo=googleanalytics&logoColor=white" />
 </p>
 
 ---
