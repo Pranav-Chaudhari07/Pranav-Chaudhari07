@@ -54,21 +54,34 @@ Churn prediction with **explainable risk scores** — single + batch CSV predict
 - **Key decision:** SHAP explanations, not just scores — business users see *why* a customer is at risk
 
 ## 🤖 GenAI / AI Agents
-- [HR & IT Helpdesk AI Agent](https://github.com/Pranav-Chaudhari07/hr-it-helpdesk-ai-agent) — LangGraph + ChromaDB RAG + real MCP Postgres tools, guardrails, voice, 10/10 eval
-- [Voice Sahayak](https://github.com/Pranav-Chaudhari07/voice-sahayak-for-scaler) — Hindi/Marathi voice-first kirana shop app
-- AWS AI for Bharat — government-schemes chatbot
+
+| Project | Stack | Highlight |
+|---|---|---|
+| [HR & IT Helpdesk AI Agent](https://github.com/Pranav-Chaudhari07/hr-it-helpdesk-ai-agent) | LangGraph · ChromaDB RAG · MCP Postgres | Guardrails, voice, 10/10 eval |
+| [Voice Sahayak](https://github.com/Pranav-Chaudhari07/voice-sahayak-for-scaler) | Voice AI · Hindi/Marathi | Voice-first kirana shop app |
+| AWS AI for Bharat | LLM Chatbot | Government-schemes assistant |
 
 ## 📊 Data Analytics
-- [Power BI Analytics Portfolio](https://github.com/Pranav-Chaudhari07/PowerBI-Analytics-Portfolio) — 4 dashboards: retail, student performance, course recommendation, sales
+
+| Project | Tool | Highlight |
+|---|---|---|
+| [Power BI Analytics Portfolio](https://github.com/Pranav-Chaudhari07/PowerBI-Analytics-Portfolio) | Power BI | 4 dashboards — retail, student performance, course recommendation, sales |
 
 ## 💻 SDE / Full-Stack
-- [Aurelle Heights](https://github.com/Pranav-Chaudhari07/aurelle-heights) — Next.js + Three.js interactive 3D real-estate site · [Live](https://aurelle-heights.vercel.app)
-- [Order-to-Audit](https://github.com/Pranav-Chaudhari07/order-to-audit-nit-trichy) — Flask/SQLite orders → GST → stock → audit, 8/8 tests
+
+| Project | Stack | Highlight |
+|---|---|---|
+| [Aurelle Heights](https://github.com/Pranav-Chaudhari07/aurelle-heights) | Next.js · Three.js | Interactive 3D real-estate site · [Live](https://aurelle-heights.vercel.app) |
+| [Order-to-Audit](https://github.com/Pranav-Chaudhari07/order-to-audit-nit-trichy) | Flask · SQLite | Orders → GST → stock → audit, 8/8 tests |
 
 ## 🏆 Hackathons
-AI Sentinel (Razorpay) · AWS AI for Bharat · Voice Sahayak (Scaler × Wispr) · HR Helpdesk (WinterHacks)
 
----
+| Event | Project |
+|---|---|
+| Razorpay Hackathon | AI Sentinel |
+| AWS AI for Bharat | Government-schemes chatbot |
+| Scaler × Wispr | Voice Sahayak |
+| WinterHacks | HR & IT Helpdesk AI Agent |
 
 ---
 
