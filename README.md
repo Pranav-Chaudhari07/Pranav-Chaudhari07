@@ -94,6 +94,7 @@ AI Sentinel (Razorpay) · AWS AI for Bharat · Voice Sahayak (Scaler × Wispr) �
 IBM Python for Data Science · Google Data Analytics · DeepLearning.AI ML in Production · Meta Front-End · AWS Cloud Technical Essentials · Google Git/GitHub
 
 ## Currently
-- Technical team, **Data Polaris** (AI & Data Science club, RCPIT)
+- Technical team, **Data Polaris** (AI/ML and Data Science club, RCPIT)
+- **Training & Placement Cell Coordinator** — Data team, RCPIT
 - Open-source contributor — Microcks (CNCF), Konflux
 - Preparing Microsoft Fabric Analytics Engineer Associate
