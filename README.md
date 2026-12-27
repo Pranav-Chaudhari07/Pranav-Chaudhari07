@@ -21,12 +21,37 @@ Focus: applied ML and AI systems — pipelines that work under real-world constr
 
 ## 📌 Pinned Projects
 
-| Project | What | Live |
-|---|---|---|
-| [DocSecure — AI Document Fraud Detection](https://github.com/Pranav-Chaudhari07/AI-Document-Fraud-Detection) | EfficientNetB0, REAL vs FAKE, 84.1% accuracy, confidence + risk | [Live](https://huggingface.co/spaces/PranavChaudhari/ai-document-fraud-detection) |
-| [Groq AI Data Analyst](https://github.com/Pranav-Chaudhari07/groq-data-analyst) | English-to-SQL, Llama 3.3 70B + DuckDB, safe read-only queries | [Live](https://groq-ai-data-analyst.onrender.com) |
-| [Pathfinder — Course Recommendation](https://github.com/Pranav-Chaudhari07/Pathfinder--Course-Recommendation-System) | Node/Express + MongoDB, quiz-based career learning paths | [Live](https://pathfinder-course-recommendation.onrender.com) |
-| [CustomerGuard — Retention Risk](https://github.com/Pranav-Chaudhari07/Retention-Risk-Analytics) | Churn prediction + SHAP, ROC-AUC 0.8412, batch CSV | [Live](https://customerguard-retention-risk.onrender.com) |
+### 🛡️ [DocSecure — AI Document Fraud Detection](https://github.com/Pranav-Chaudhari07/AI-Document-Fraud-Detection) · [Live Demo](https://huggingface.co/spaces/PranavChaudhari/ai-document-fraud-detection)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+
+Document authenticity verification — upload a document image, get **REAL / FAKE verdict with confidence score and risk level**. **84.1% test accuracy** (F1 0.8403) on 150+ document images.
+- **Architecture:** EfficientNetB0 transfer learning, fine-tuned top layers; OpenCV preprocessing (noise removal, adaptive thresholding, augmentation); Flask REST API + Hugging Face live demo
+- **Key decision:** preprocessing as first-class — low-quality scans caused high variance; adaptive thresholding stabilised predictions as much as model choice
+- **Key decision:** fine-tune depth vs overfitting on a small dataset — dropout + minority-class augmentation
+
+### 📊 [Groq AI Data Analyst](https://github.com/Pranav-Chaudhari07/groq-data-analyst) · [Live Demo](https://groq-ai-data-analyst.onrender.com)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) ![Groq](https://img.shields.io/badge/Groq_API-F55036?style=flat-square&logoColor=white) ![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+
+Ask questions in plain English over CSV/Excel — get **SQL results and charts, no SQL knowledge needed**.
+- **Architecture:** Groq Llama 3.3 70B as English-to-SQL compiler → DuckDB in-process analytics on the uploaded file → Streamlit upload/chat/chart UI
+- **Key decision:** LLM as query layer, not chatbot — every answer traces to an inspectable SQL query
+- **Safety:** read-only single-SELECT enforcement, write/file functions blocked, row limits, BYOK API key
+
+### 🧭 [Pathfinder — Course Recommendation System](https://github.com/Pranav-Chaudhari07/Pathfinder--Course-Recommendation-System) · [Live Demo](https://pathfinder-course-recommendation.onrender.com)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+
+Personalised learning paths — skill quiz → **career-aligned course sequence with bookmarks**.
+- **Architecture:** Node/Express REST API, MongoDB user profiles/bookmarks, vanilla JS frontend, hashed-password auth
+- **Key decision:** quiz-first profiling handles cold-start — recommendations from declared skills/interests, no history needed
+- **Engineering:** validation, duplicate handling, health endpoint, demo-mode fallback storage
+
+### 🛡️ [CustomerGuard — Retention Risk Analytics](https://github.com/Pranav-Chaudhari07/Retention-Risk-Analytics) · [Live Demo](https://customerguard-retention-risk.onrender.com)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![SHAP](https://img.shields.io/badge/SHAP-Explainability-blue?style=flat-square)
+
+Churn prediction with **explainable risk scores** — single + batch CSV prediction, dashboard. IBM Telco 7,043 records, **ROC-AUC 0.8412**, recall 78.07%.
+- **Architecture:** ML pipeline + FastAPI serving, SHAP feature attribution per prediction, schema/row validation, upload caps
+- **Key decision:** recall-first thresholding — missing a churner costs more than a false alarm in retention campaigns
+- **Key decision:** SHAP explanations, not just scores — business users see *why* a customer is at risk
 
 ## 🤖 GenAI / AI Agents
 - [HR & IT Helpdesk AI Agent](https://github.com/Pranav-Chaudhari07/hr-it-helpdesk-ai-agent) — LangGraph + ChromaDB RAG + real MCP Postgres tools, guardrails, voice, 10/10 eval
