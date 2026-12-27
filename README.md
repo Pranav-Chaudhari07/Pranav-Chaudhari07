@@ -97,7 +97,20 @@ AI Sentinel (Razorpay) · AWS AI for Bharat · Voice Sahayak (Scaler × Wispr) �
 
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,js,html,css,tensorflow,flask,fastapi,nodejs,express,mongodb,mysql,git,github,docker,vscode" />
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
+  <img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" />
+  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/RAG_%2B_MCP-7C3AED?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Groq_Llama_3.3_70B-F55036?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/SHAP-Explainability-0EA5E9?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+  <img src="https://img.shields.io/badge/LLM_Evaluation-111827?style=for-the-badge" />
 </p>
 
 ---
