@@ -70,12 +70,17 @@ AI Sentinel (Razorpay) · AWS AI for Bharat · Voice Sahayak (Scaler × Wispr) �
 
 ---
 
-## Experience
-- **ML Intern — Zidio** *(Apr–May 2026)* — FORESIGHT demand/inventory platform
-- **AI Model Evaluation — Crossing Hurdles** *(Jul–Aug 2026)*
-- **AI Content Writing Intern — InAmigos Foundation** *(Jan–Mar 2026)*
-- **AI & Prompt Engineering Intern — Vault of Code** *(Jan–Mar 2025)* — LLM pipelines, 15% latency reduction
-- **Software Development Intern — Vault of Code** *(Jun–Aug 2024)* — production web interfaces, EDITKARO.IN
+---
+
+## 💼 Experience
+
+| Role | Company | Period | Highlight |
+|---|---|---|---|
+| ML Intern | Zidio | Apr–May 2026 | FORESIGHT demand/inventory platform |
+| AI Model Evaluation | Crossing Hurdles | Jul–Aug 2026 | LLM output evaluation |
+| AI Content Writing Intern | InAmigos Foundation | Jan–Mar 2026 | AI content workflows |
+| AI & Prompt Engineering Intern | Vault of Code | Jan–Mar 2025 | LLM pipelines, 15% latency reduction |
+| Software Development Intern | Vault of Code | Jun–Aug 2024 | Production web interfaces, EDITKARO.IN |
 
 ## 🛠️ Skillset
 
@@ -90,10 +95,23 @@ AI Sentinel (Razorpay) · AWS AI for Bharat · Voice Sahayak (Scaler × Wispr) �
 | Data / BI | Power BI · Excel · Dashboards · Airflow (self-taught) |
 | Tools | Git/GitHub · Docker · Postman · VS Code · Jupyter Notebook · Jira/Slack |
 
-## Certifications
-IBM Python for Data Science · Google Data Analytics · DeepLearning.AI ML in Production · Meta Front-End · AWS Cloud Technical Essentials · Google Git/GitHub
 
-## Currently
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,js,html,css,tensorflow,flask,fastapi,nodejs,express,mongodb,mysql,git,github,docker,vscode" />
+</p>
+
+---
+
+## 🎓 Certifications
+![IBM](https://img.shields.io/badge/IBM-Python_for_Data_Science-052FAD?style=flat-square) ![Google](https://img.shields.io/badge/Google-Data_Analytics-4285F4?style=flat-square) ![DeepLearning.AI](https://img.shields.io/badge/DeepLearning.AI-ML_in_Production-FF6F00?style=flat-square) ![Meta](https://img.shields.io/badge/Meta-Front--End-0082FB?style=flat-square) ![AWS](https://img.shields.io/badge/AWS-Cloud_Technical_Essentials-FF9900?style=flat-square) ![Google](https://img.shields.io/badge/Google-Git_%26_GitHub-4285F4?style=flat-square)
+
+---
+
+## 🔭 Currently
 - Technical team, **Data Polaris** (AI/ML and Data Science club, RCPIT)
 - **Training & Placement Cell Coordinator** — Data team, RCPIT
 - Preparing Microsoft Fabric Analytics Engineer Associate
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a5f,100:0f172a&height=100&section=footer" />
+</p>
