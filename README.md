@@ -96,5 +96,4 @@ IBM Python for Data Science · Google Data Analytics · DeepLearning.AI ML in Pr
 ## Currently
 - Technical team, **Data Polaris** (AI/ML and Data Science club, RCPIT)
 - **Training & Placement Cell Coordinator** — Data team, RCPIT
-- Open-source contributor — Microcks (CNCF), Konflux
 - Preparing Microsoft Fabric Analytics Engineer Associate
